@@ -1,0 +1,44 @@
+# build output and installers - never committed
+build/
+.dart_tool/
+.flutter-plugins-dependencies
+.gradle/
+.cxx/
+.kotlin/
+ephemeral/
+node_modules/
+*.apk
+*.aab
+*.ipa
+*.exe
+*.dll
+*.msi
+*.msix
+*.so
+*.zip
+*.7z
+*.rar
+releases/
+dist/
+
+# machine specific files and secrets
+local.properties
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+google-services.json
+.clasp.json
+.clasprc.json
+
+# editor / OS
+.idea/
+.vscode/
+*.iml
+*.log
+~$*
+Thumbs.db
+.DS_Store
